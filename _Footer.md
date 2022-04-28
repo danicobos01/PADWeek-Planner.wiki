@@ -1,0 +1,1 @@
+[Memoria](https://github.com/danicobos01/PADWeek-Planner/blob/main/MemoriaWeekPlanner.pdf)
